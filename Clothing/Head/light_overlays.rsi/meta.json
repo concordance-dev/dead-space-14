@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "license": null,
+  "copyright": null,
+  "size": {
+    "x": 32,
+    "y": 32
+  },
+  "states": [
+    {
+      "name": "helmet_light",
+      "directions": 4
+    },
+    {
+      "name": "helmet_light_dual",
+      "directions": 4
+    },
+    {
+      "name": "helmet_light_green",
+      "directions": 4
+    },
+    {
+      "name": "helmet_light_dual_green",
+      "directions": 4
+    },
+    {
+      "name": "hardhat_light",
+      "directions": 4
+    },
+    {
+      "name": "explorer_light",
+      "directions": 4
+    },
+    {
+      "name": "zealothelm_light",
+      "directions": 4
+    },
+    {
+      "name": "special_forces_light",
+      "directions": 4
+    },
+    {
+      "name": "carver_light",
+      "directions": 4
+    },
+    {
+      "name": "wasp_light",
+      "directions": 4
+    },
+    {
+      "name": "marksman_light",
+      "directions": 4
+    },
+    {
+      "name": "arctic_light",
+      "directions": 4
+    },
+    {
+      "name": "ds_astro_rig_light",
+      "directions": 4
+    }
+  ]
+}

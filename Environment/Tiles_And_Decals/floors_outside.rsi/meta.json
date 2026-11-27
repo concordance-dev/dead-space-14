@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "license": null,
+  "copyright": null,
+  "size": {
+    "x": 32,
+    "y": 32
+  },
+  "states": [
+    {
+      "name": "wet_soft",
+      "directions": 4
+    },
+    {
+      "name": "wet_firm",
+      "directions": 4
+    },
+    {
+      "name": "wet_muddy",
+      "directions": 4
+    },
+    {
+      "name": "wet_cracked",
+      "directions": 4
+    },
+    {
+      "name": "dry_soft",
+      "directions": 4
+    },
+    {
+      "name": "dry_firm",
+      "directions": 4
+    },
+    {
+      "name": "dry_muddy",
+      "directions": 4
+    },
+    {
+      "name": "dry_cracked",
+      "directions": 4
+    },
+    {
+      "name": "dug"
+    },
+    {
+      "name": "wet_soft_dug",
+      "directions": 4
+    },
+    {
+      "name": "wet_firm_dug",
+      "directions": 4
+    },
+    {
+      "name": "wet_muddy_dug",
+      "directions": 4
+    },
+    {
+      "name": "wet_cracked_dug",
+      "directions": 4
+    },
+    {
+      "name": "dug2"
+    },
+    {
+      "name": "dry_soft_dug",
+      "directions": 4
+    },
+    {
+      "name": "dry_firm_dug",
+      "directions": 4
+    },
+    {
+      "name": "dry_muddy_dug",
+      "directions": 4
+    },
+    {
+      "name": "dry_cracked_dug",
+      "directions": 4
+    }
+  ]
+}

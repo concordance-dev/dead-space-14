@@ -1,0 +1,217 @@
+{
+  "version": 1,
+  "license": null,
+  "copyright": null,
+  "size": {
+    "x": 32,
+    "y": 32
+  },
+  "states": [
+    {
+      "name": "scratches",
+      "directions": 4
+    },
+    {
+      "name": "dent",
+      "directions": 4
+    },
+    {
+      "name": "dent_big",
+      "directions": 4
+    },
+    {
+      "name": "missing",
+      "directions": 4
+    },
+    {
+      "name": "bent",
+      "directions": 4
+    },
+    {
+      "name": "bent2",
+      "directions": 4
+    },
+    {
+      "name": "single",
+      "directions": 4
+    },
+    {
+      "name": "double",
+      "directions": 4
+    },
+    {
+      "name": "single_mirrored",
+      "directions": 4
+    },
+    {
+      "name": "border",
+      "directions": 4
+    },
+    {
+      "name": "border_corner",
+      "directions": 4
+    },
+    {
+      "name": "border_half",
+      "directions": 4
+    },
+    {
+      "name": "border_corner_half",
+      "directions": 4
+    },
+    {
+      "name": "border_corner_i",
+      "directions": 4
+    },
+    {
+      "name": "mono_half",
+      "directions": 4
+    },
+    {
+      "name": "mono_corner",
+      "directions": 4
+    },
+    {
+      "name": "mono_tri",
+      "directions": 4
+    },
+    {
+      "name": "asylum_blood"
+    },
+    {
+      "name": "asylum_blood2"
+    },
+    {
+      "name": "asylum_filth"
+    },
+    {
+      "name": "asylum_filth2"
+    },
+    {
+      "name": "asylum_scratch"
+    },
+    {
+      "name": "asylum_missing"
+    },
+    {
+      "name": "outline_striped"
+    },
+    {
+      "name": "outline"
+    },
+    {
+      "name": "outline_striped_soft"
+    },
+    {
+      "name": "slashed_border",
+      "directions": 4
+    },
+    {
+      "name": "plastic_slab_s",
+      "directions": 4
+    },
+    {
+      "name": "plastic_slab_m",
+      "directions": 4
+    },
+    {
+      "name": "plastic_slab_l",
+      "directions": 4
+    },
+    {
+      "name": "plastic_slab_xl",
+      "directions": 4
+    },
+    {
+      "name": "slats_end",
+      "directions": 4
+    },
+    {
+      "name": "slats_start",
+      "directions": 4
+    },
+    {
+      "name": "slats_end_c",
+      "directions": 4
+    },
+    {
+      "name": "slats_start_c",
+      "directions": 4
+    },
+    {
+      "name": "slats_end_c_r",
+      "directions": 4
+    },
+    {
+      "name": "slats_start_c_r",
+      "directions": 4
+    },
+    {
+      "name": "slats_corner",
+      "directions": 4
+    },
+    {
+      "name": "slats_cs",
+      "directions": 4
+    },
+    {
+      "name": "slats",
+      "directions": 4
+    },
+    {
+      "name": "slats_cs_r",
+      "directions": 4
+    },
+    {
+      "name": "slats_ce",
+      "directions": 4
+    },
+    {
+      "name": "slats_ce_r",
+      "directions": 4
+    },
+    {
+      "name": "slats_cc",
+      "directions": 4
+    },
+    {
+      "name": "slats_cc_r",
+      "directions": 4
+    },
+    {
+      "name": "slats_twist",
+      "directions": 4
+    },
+    {
+      "name": "slats_twist_r",
+      "directions": 4
+    },
+    {
+      "name": "grate",
+      "directions": 4
+    },
+    {
+      "name": "tech_nub",
+      "directions": 4
+    },
+    {
+      "name": "tech_chip",
+      "directions": 4
+    },
+    {
+      "name": "tech_duo",
+      "directions": 4
+    },
+    {
+      "name": "frame",
+      "directions": 4
+    },
+    {
+      "name": "tiles"
+    },
+    {
+      "name": "frame_tiles",
+      "directions": 4
+    }
+  ]
+}

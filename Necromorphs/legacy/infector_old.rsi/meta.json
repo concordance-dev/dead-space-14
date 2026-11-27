@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "license": null,
+  "copyright": null,
+  "size": {
+    "x": 32,
+    "y": 32
+  },
+  "states": [
+    {
+      "name": "infector",
+      "directions": 4
+    },
+    {
+      "name": "infector_l",
+      "directions": 4,
+      "delays": [
+        [
+          0.1,
+          0.1,
+          0.1
+        ],
+        [
+          0.1,
+          0.1,
+          0.1
+        ],
+        [
+          0.1,
+          0.1,
+          0.1
+        ],
+        [
+          0.1,
+          0.1,
+          0.1
+        ]
+      ]
+    },
+    {
+      "name": "infector_d"
+    },
+    {
+      "name": "r_wing",
+      "directions": 4
+    },
+    {
+      "name": "l_wing",
+      "directions": 4
+    },
+    {
+      "name": "proboscis",
+      "directions": 4
+    },
+    {
+      "name": "torso",
+      "directions": 4
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "license": null,
+  "copyright": null,
+  "size": {
+    "x": 48,
+    "y": 48
+  },
+  "states": [
+    {
+      "name": "Dessicated Slasher",
+      "directions": 4
+    },
+    {
+      "name": "Fleshy Slasher",
+      "directions": 4
+    },
+    {
+      "name": "Stunned Dessicated Slasher"
+    },
+    {
+      "name": "Dessicated Slasher Dead"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "license": null,
+  "copyright": null,
+  "size": {
+    "x": 48,
+    "y": 48
+  },
+  "states": [
+    {
+      "name": "frame",
+      "directions": 4
+    },
+    {
+      "name": "tiles",
+      "directions": 4
+    },
+    {
+      "name": "frame_tiles",
+      "directions": 4
+    }
+  ]
+}
